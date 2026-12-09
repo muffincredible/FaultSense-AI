@@ -1,0 +1,40 @@
+# Python & Byte-compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environments (Sanal Ortamlar)
+.env
+.env*
+!.env.example
+.venv
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# Node.js & Frontend Bağımlılıkları / Derleme Çıktıları
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/bun.lock
+package-lock.json
+
+# IDEs & Editorler
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS & Loglar
+.DS_Store
+Thumbs.db
+*.log
+
+# Jupyter & Cache
+.ipynb_checkpoints/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/

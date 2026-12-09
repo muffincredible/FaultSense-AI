@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+numpy
+pandas
+joblib
+python-multipart
+scikit-learn
+lightgbm
+shap
+crewai
+python-dotenv
+sqlalchemy
+litellm
