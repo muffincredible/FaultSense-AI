@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="200" height="200" alt="FaultSense AI Logo" src="https://github.com/user-attachments/assets/5f52efb1-5d4e-42b2-9d92-355d3dff5eb3" />
+  <img width="200" height="200" alt="FaultSense AI Logo" src="docs/logo.png" />
   <h1>FaultSense AI</h1>
   <p><strong>An IoT-Based Predictive Maintenance Platform with Explainable AI and Local Multi-Agent Analysis</strong></p>
 
